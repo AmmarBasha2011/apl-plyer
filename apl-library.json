@@ -1,18 +1,19 @@
 {
-  "name": "plyer",
-  "version": "1.0.0",
-  "title": "مكتبة plyer للغة APL",
-  "description": "واجهات منصات الهواتف والحاسوب. كلمات عربية للغة APL تلف حزمة plyer.",
-  "entry": "plyer_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "plyer"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "plyer"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-plyer"
+ "name": "plyer",
+ "version": "1.0.0",
+ "title": "مكتبة plyer للغة APL",
+ "description": "واجهات منصات الهواتف والحاسوب. كلمات عربية للغة APL تلف حزمة plyer.",
+ "entry": "plyer_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "plyer"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "plyer"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-plyer",
+ "package": "plyer"
 }
